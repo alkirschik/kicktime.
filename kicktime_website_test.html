@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KickTime – Alekirias Fußballportal</title>
+<style>
+:root{--navy:#06172d;--navy2:#0b2340;--panel:#0d2948;--line:#1d4568;--blue:#69c2ff;--pale:#dff3ff;--muted:#a9bfd2}
+*{box-sizing:border-box}body{margin:0;background:var(--navy);color:#f5f9ff;font-family:Arial,Helvetica,sans-serif}
+header{background:#041226;border-bottom:1px solid var(--line)}
+.top{max-width:1200px;margin:auto;padding:20px 24px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:white}
+.mark{width:62px;height:48px;display:grid;place-items:center;font-size:34px;font-weight:900;font-style:italic;letter-spacing:-7px;color:white;text-shadow:4px 0 var(--blue)}
+.brandname{font-size:30px;font-weight:900;font-style:italic;letter-spacing:1px}.brandname span{color:var(--blue)}
+.tagline{margin-left:auto;color:#c5d8e9;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+nav{border-top:1px solid #142e4b;background:#071a31}
+.navinner{max-width:1200px;margin:auto;display:flex;gap:4px;padding:0 24px;overflow-x:auto}
+nav a{color:#dce9f5;text-decoration:none;padding:15px 16px;font-weight:700;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover,nav a.active{color:var(--blue);border-color:var(--blue)}
+main{max-width:1200px;margin:26px auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.55fr 1fr;gap:18px}
+.feature{min-height:320px;border:1px solid var(--line);border-radius:13px;padding:30px;background:linear-gradient(120deg,#0d3155,#07182d 72%);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.feature:before{content:"";position:absolute;width:330px;height:330px;border:2px solid #2d6797;border-radius:50%;right:-55px;top:-95px;opacity:.5}
+.feature:after{content:"⚽";position:absolute;right:60px;top:58px;font-size:105px;filter:drop-shadow(0 10px 18px #0008)}
+.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.05;margin:12px 0;max-width:600px}
+.feature p{color:#d2e1ee;line-height:1.5;max-width:570px;margin:0}
+.side{display:grid;gap:12px}
+.sidecard,.panel{background:var(--navy2);border:1px solid var(--line);border-radius:12px;padding:18px}
+.sidecard h3{margin:7px 0;font-size:18px}.sidecard p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:30px 0 14px}
+.sectionhead h2{margin:0;font-size:21px}.sectionhead small{color:var(--blue);letter-spacing:1px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.team{display:flex;align-items:center;gap:13px;padding:15px;background:var(--navy2);border:1px solid var(--line);border-radius:10px}
+.crest{width:42px;height:42px;border-radius:9px;background:#123d64;border:1px solid #3c78a8;display:grid;place-items:center;color:#dff3ff;font-weight:900;font-size:13px}
+.team strong{display:block;font-size:15px}.team span{font-size:12px;color:var(--muted)}
+.notice{padding:17px;border-left:3px solid var(--blue);background:#0a213b;color:#c7d9e8;border-radius:0 8px 8px 0;line-height:1.5}
+footer{border-top:1px solid var(--line);margin-top:38px;padding:24px;color:#8fa9bf;text-align:center;font-size:12px}
+.search{width:100%;max-width:330px;background:#071a31;border:1px solid #315675;border-radius:8px;padding:11px 13px;color:white;font-size:14px}
+@media(max-width:760px){.top{padding:16px}.tagline{display:none}.hero{grid-template-columns:1fr}.feature{min-height:290px}.grid{grid-template-columns:1fr 1fr}main{padding:0 15px}.navinner{padding:0 10px}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.brandname{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <a class="brand" href="#" aria-label="KickTime Startseite">
+      <div class="mark">KT</div>
+      <div class="brandname">KICK<span>TIME</span></div>
+    </a>
+    <div class="tagline">Der Fußball. Die Geschichten. Alekiria.</div>
+  </div>
+  <nav><div class="navinner">
+    <a class="active" href="#start">Startseite</a><a href="#provelige">Provelige</a><a href="#vereine">Vereine</a><a href="#transfers">Transfermarkt</a><a href="#nachrichten">Nachrichten</a><a href="#ergebnisse">Tabellen &amp; Ergebnisse</a>
+  </div></nav>
+</header>
+<main id="start">
+  <section class="hero">
+    <article class="feature">
+      <div class="kicker">KickTime · Startschuss</div>
+      <h1>Alekirias Fußballwelt hat eine neue Stimme.</h1>
+      <p>Willkommen bei KickTime – dem Nachrichtenportal rund um die Vereine und Wettbewerbe des alekirischen Fußballs.</p>
+    </article>
+    <div class="side" id="nachrichten">
+      <article class="sidecard"><div class="kicker">Provelige</div><h3>Die Liga im Mittelpunkt</h3><p>Hier erscheinen künftig Spielberichte, Tabellen-Updates und Geschichten aus dem Wettbewerb.</p></article>
+      <article class="sidecard" id="transfers"><div class="kicker">Transfermarkt</div><h3>Wechsel und Gerüchte</h3><p>Transfermeldungen werden hier veröffentlicht, sobald bestätigte Informationen vorliegen.</p></article>
+      <article class="sidecard"><div class="kicker">Vereinswelt</div><h3>14 bekannte Clubs</h3><p>Die Vereinsübersicht ist bereits angelegt – weitere Vereinsprofile können folgen.</p></article>
+    </div>
+  </section>
+
+  <div class="sectionhead" id="vereine"><h2>Vereine in Alekiria</h2><small>CLUBÜBERSICHT</small></div>
+  <input class="search" id="teamSearch" type="search" placeholder="Verein suchen …" aria-label="Verein suchen">
+  <section class="grid" id="teamGrid" style="margin-top:14px">
+    <div class="team"><div class="crest">MR</div><div><strong>MSC Rodling</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">AM</div><div><strong>Adals Marvan</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">MC</div><div><strong>Marvan City</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">KN</div><div><strong>Kaser Nordor</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">FA</div><div><strong>FC Aiser</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">SK</div><div><strong>1. SK Karoldorp</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">WU</div><div><strong>Westdorp United</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">NA</div><div><strong>Norstata AK</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">GT</div><div><strong>Gremving Town</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">SF</div><div><strong>Sholleborg FC</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">AD</div><div><strong>Aiser Dorplengs</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">MR</div><div><strong>MC Ranen</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">OL</div><div><strong>Olledorp Lövens</strong><span>Alekirischer Fußballclub</span></div></div>
+    <div class="team"><div class="crest">MF</div><div><strong>Makenstata FC</strong><span>Alekirischer Fußballclub</span></div></div>
+  </section>
+
+  <div class="sectionhead" id="provelige"><h2>Provelige &amp; Ergebnisse</h2><small>DEMO-BEREICH</small></div>
+  <div class="notice" id="ergebnisse"><strong>Noch keine Tabelle oder Resultate eingetragen.</strong><br>Dieser Testentwurf enthält bewusst keine erfundenen Platzierungen, Spielstände oder Transfermeldungen. Sobald die offiziellen Daten vorliegen, werden sie hier ergänzt.</div>
+</main>
+<footer>© KickTime · Alekirias Fußballportal · Erster Website-Testentwurf</footer>
+<script>
+const search=document.getElementById('teamSearch');
+const cards=[...document.querySelectorAll('.team')];
+search.addEventListener('input',()=>{
+ const q=search.value.trim().toLocaleLowerCase('de');
+ cards.forEach(card=>card.hidden=!card.textContent.toLocaleLowerCase('de').includes(q));
+});
+</script>
+</body>
+</html>
